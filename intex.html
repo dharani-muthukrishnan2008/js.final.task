@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Virtual Event Registration & Quiz</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <h1>Virtual Event Registration & Quiz</h1>
+
+  <div class="section" id="registrationSection">
+    <h2>Register</h2>
+    <label>Name: </label>
+    <input type="text" id="name" placeholder="Enter your name"><br>
+    <label>Email: </label>
+    <input type="email" id="email" placeholder="Enter your email"><br>
+    <label>Age: </label>
+    <input type="number" id="age" placeholder="Enter your age"><br><br>
+    <button onclick="register()">Register</button>
+    <p class="error" id="errorMsg"></p>
+  </div>
+
+  <div class="sectionhidden" id="quizSection">
+    <h2>Quiz</h2>
+    <div id="quizContainer"></div>
+    <p id="loadingMsg"></p>
+  </div>
+  
+  
+
+  <div class="sectionhidden" id="resultSection">
+    <h2>Result Summary</h2>
+    <p id="resultSummary"></p>
+    <pre id="jsonOutput"></pre>
+  </div>
+
+  <script src="final task.js"></script>
+</body>
+</html>
